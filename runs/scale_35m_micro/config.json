@@ -1,0 +1,53 @@
+{
+  "run_name": "scale_35m_micro",
+  "preset": "micro",
+  "model_config": {
+    "arch": "modern",
+    "vocab_size": 50304,
+    "context_length": 1024,
+    "n_layers": 9,
+    "d_model": 384,
+    "n_heads": 6,
+    "n_kv_heads": 6,
+    "d_ff": 1024,
+    "qk_norm": true,
+    "rope_theta": 10000.0,
+    "tie_weights": true,
+    "dropout": 0.0
+  },
+  "param_counts": {
+    "total": 35250432,
+    "non_emb": 15933696,
+    "emb": 19316736
+  },
+  "flops_per_token": {
+    "linear_6nd_per_tok": 211502592.0,
+    "attn_causal_per_tok": 21233664.0,
+    "total_per_tok": 232736256.0
+  },
+  "optimizer": "muon",
+  "optimizer_params": {
+    "muon_tensors": 63,
+    "muon_params": 15925248,
+    "adam_params": 19325184
+  },
+  "lr": 0.002,
+  "muon_lr": 0.022,
+  "weight_decay": 0.1,
+  "schedule": "cosine",
+  "world_size": 1,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "peak_bf16_tflops_per_gpu": 165.2,
+  "micro_batch_size": 4,
+  "grad_accum_steps": 16,
+  "tokens_per_step": 65536,
+  "max_steps": 10757,
+  "actual_total_tokens": 704970752,
+  "tokens_per_param_total": 19.999,
+  "tokens_per_param_non_emb": 44.244,
+  "total_flops_6nd": 1.491031413321892e+17,
+  "total_flops_exact": 1.640722534099845e+17,
+  "warmup_steps": 537,
+  "seed": 42,
+  "val_bytes_per_token": 4.618565
+}

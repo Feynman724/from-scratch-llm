@@ -1,0 +1,18 @@
+# Python & OS
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.DS_Store
+
+# Large binary corpora, parquets & checkpoints (deterministically reproducible via src/prepare_*.py)
+*.bin
+*.parquet
+*.pt
+*.pth
+logs/
+inductor_cache/
+triton_cache/
+
+# Local standalone HTML preview (live version is published on blog.oppenheimer123.xyz)
+reports/blog_post_preview.html

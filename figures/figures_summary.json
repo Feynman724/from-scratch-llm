@@ -1,0 +1,10 @@
+{
+  "scaling_fit": "α = 0.093, L∞ = 1.20, R² = 0.9994",
+  "era_speedup": {
+    "gpt2_final_val": 3.6847,
+    "frontier_final_val": 3.5013,
+    "cross_tokens_m": 228.5,
+    "gpt2_total_tokens_m": 406.0,
+    "token_speedup_x": 1.78
+  }
+}

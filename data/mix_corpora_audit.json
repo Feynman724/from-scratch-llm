@@ -1,0 +1,24 @@
+{
+  "codeparrot_py": {
+    "train_docs": 197000,
+    "val_docs": 3000,
+    "train_tokens": 916811558,
+    "val_tokens": 13740009,
+    "val_bytes_per_token": 2.22317,
+    "elapsed_s": 27.6
+  },
+  "tinystories": {
+    "train_docs": 599944,
+    "val_docs": 21990,
+    "train_tokens": 134654890,
+    "val_tokens": 4765918,
+    "val_bytes_per_token": 4.03246,
+    "elapsed_s": 57.1
+  },
+  "fineweb_hq4": {
+    "train_docs": 287903,
+    "train_tokens": 312505895,
+    "bytes_per_token": 4.64348,
+    "elapsed_s": 103.8
+  }
+}

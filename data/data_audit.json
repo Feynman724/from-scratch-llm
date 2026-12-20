@@ -1,0 +1,36 @@
+{
+  "dataset": "HuggingFaceFW/fineweb-edu (sample-10BT)",
+  "shards": [
+    "sample/10BT/000_00000.parquet",
+    "sample/10BT/001_00000.parquet",
+    "sample/10BT/002_00000.parquet"
+  ],
+  "tokenizer": "tiktoken/gpt2",
+  "vocab_size_raw": 50257,
+  "vocab_size_padded": 50304,
+  "train_docs": 2163675,
+  "val_docs": 16000,
+  "short_docs_filtered": 0,
+  "val_overlap_removed_from_train": 325,
+  "post_clean_overlap_count": 0,
+  "train_tokens": 2236212492,
+  "val_tokens": 16030782,
+  "train_bytes": 10336863063,
+  "val_bytes": 74039215,
+  "train_bytes_per_token": 4.622487,
+  "val_bytes_per_token": 4.618565,
+  "edu_score_histogram": {
+    "1": 0,
+    "2": 0,
+    "3": 1875763,
+    "4": 286226,
+    "5": 1686
+  },
+  "doc_char_len_percentiles": {
+    "p10": 982,
+    "p50": 2954,
+    "p90": 8944,
+    "p99": 37005
+  },
+  "total_tokenize_seconds": 395.14
+}
